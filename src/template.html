@@ -1,0 +1,100 @@
+<!doctype html><html lang="ar" dir="rtl" data-theme="dark"><head><meta charset="utf-8"><title>رزيق لينك</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#0b1020;--bg2:#111833;--card:#151d3b;--card2:#1b2549;--line:#26315e;--tx:#e8ecff;--mut:#8b96c4;--pri:#6366f1;--pri2:#22d3ee;--ok:#22c55e;--bad:#ef4444;--sh:0 8px 30px rgba(0,0,0,.35)}
+[data-theme=light]{--bg:#eef1fb;--bg2:#fff;--card:#fff;--card2:#f4f6ff;--line:#dde2f5;--tx:#141a38;--mut:#5d6794;--sh:0 8px 24px rgba(60,70,140,.12)}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(1000px 500px at 85% -10%,rgba(99,102,241,.25),transparent),var(--bg);color:var(--tx);min-height:100vh}
+.shell{display:flex;min-height:100vh}
+aside{width:230px;background:var(--bg2);border-inline-end:1px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin-bottom:18px}
+.logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--pri),var(--pri2));display:grid;place-items:center;box-shadow:0 6px 18px rgba(99,102,241,.5)}
+.nav{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:var(--mut);font-size:14px}
+.nav.act{background:var(--card2);color:var(--tx);font-weight:700}
+.nav svg{width:18px;height:18px}
+.spacer{flex:1}.sm{font-size:12px;color:var(--mut)}
+.content{flex:1;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 26px;border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.top h2{margin:0;font-size:20px}
+#who{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+main{padding:22px 26px;max-width:1150px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--sh);margin-bottom:18px}
+.card h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px}
+input,textarea{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%;margin:5px 0 10px;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--pri);border-color:transparent}
+label{font-size:12px;color:var(--mut)}
+button{background:linear-gradient(135deg,var(--pri),#7c3aed);color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font:inherit;font-weight:600;transition:.15s;box-shadow:0 4px 14px rgba(99,102,241,.35)}
+button:hover{transform:translateY(-1px);filter:brightness(1.08)}button:disabled{opacity:.4;cursor:not-allowed;transform:none}
+button.gray{background:var(--card2);color:var(--tx);box-shadow:none;border:1px solid var(--line)}
+button.red{background:linear-gradient(135deg,#ef4444,#be123c);box-shadow:0 4px 14px rgba(239,68,68,.35)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:220px}.btns{display:flex;gap:8px;flex-wrap:wrap}.btns button{flex:0 0 auto}
+.code{font:700 30px/1 Consolas,monospace;letter-spacing:6px;direction:ltr;text-align:center;background:var(--card2);border:1px dashed var(--pri);padding:16px;border-radius:12px;color:var(--pri2)}
+.dev{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.dev .hd{display:flex;align-items:center;gap:12px}
+.pc{width:44px;height:44px;border-radius:12px;background:var(--card);display:grid;place-items:center;color:var(--pri2)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 10px;border-radius:99px;margin-top:3px}
+.pill.on{background:rgba(34,197,94,.15);color:var(--ok)}.pill.off{background:rgba(139,150,196,.15);color:var(--mut)}
+.pill i{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}
+.empty{color:var(--mut);padding:14px;text-align:center;border:1px dashed var(--line);border-radius:12px;grid-column:1/-1}
+.vids{display:grid;grid-template-columns:2fr 1fr;gap:12px}@media(max-width:800px){.vids{grid-template-columns:1fr}aside{display:none}}
+video{width:100%;background:#000;border-radius:12px;aspect-ratio:16/9;object-fit:contain;border:1px solid var(--line)}
+.tag{font-size:12px;color:var(--mut);margin:0 2px 4px;display:block}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:20px;text-align:center;color:var(--mut);margin:8px 0}
+.drop input{display:none}.drop label{cursor:pointer;color:var(--pri2);font-weight:700;font-size:14px}
+#files>div{background:var(--card2);border-radius:10px;padding:9px 12px;margin-top:6px;font-size:13px}#files a{color:var(--pri2)}
+#log{font:12px Consolas,monospace;max-height:130px;overflow:auto;white-space:pre-wrap;color:var(--mut);direction:ltr;text-align:left}
+#banner{display:none;position:sticky;top:0;background:linear-gradient(90deg,#dc2626,#be123c);color:#fff;padding:11px;text-align:center;font-weight:700;z-index:99;box-shadow:0 4px 20px rgba(220,38,38,.5)}
+.center{max-width:460px;margin:60px auto}
+.theme{background:var(--card2);color:var(--tx);box-shadow:none;border:1px solid var(--line);padding:8px 12px}
+
+button,.nav,.dev button{min-height:44px;touch-action:manipulation}
+input,textarea{font-size:16px;min-height:44px}
+video{touch-action:none}
+#kbIn{position:fixed;opacity:0;pointer-events:none;width:1px;height:1px;bottom:0}
+@media(max-width:800px){
+ .shell{display:block} aside{display:none}
+ .top{padding:10px 12px;flex-wrap:wrap;gap:8px}.top h2{font-size:17px} main{padding:12px}
+ .card{padding:13px;border-radius:14px}.grid{grid-template-columns:1fr}.row>*{min-width:100%}
+ .btns{width:100%}.btns button{flex:1 1 45%}.code{font-size:24px;letter-spacing:3px;padding:12px}
+ #who{width:100%;justify-content:space-between}.center{margin:20px auto}
+ .vids{grid-template-columns:1fr}.vids>div:nth-child(2){display:none}
+}
+@media(max-width:800px) and (orientation:landscape){.vids{grid-template-columns:2fr 1fr}.vids>div:nth-child(2){display:block}}
+</style></head><body>
+<div id="banner"></div><div id="picker" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:200;overflow:auto"><div class="card" style="max-width:760px;margin:40px auto"><h3>اختر الشاشة أو النافذة المراد مشاركتها</h3><div class="grid" id="pickGrid"></div><button class="gray" id="pickCancel">إلغاء</button></div></div><input id="kbIn" autocomplete="off" autocapitalize="off" aria-hidden="true">
+<div class="shell">
+<aside><div class="brand"><div class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></div>رزيق لينك</div>
+<div class="nav act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>الأجهزة</div>
+<div class="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h10l6 6v10H4z"/></svg>الملفات</div>
+<div class="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>الأمان</div>
+<div class="spacer"></div><div class="sm">v1.0 · مجاني · مباشر بين الأجهزة<br>الشاشة والكاميرا لا تُخزَّن</div></aside>
+<div class="content">
+<div class="top"><h2>لوحة التحكم</h2><div id="who"></div><button class="theme" id="theme">الوضع الفاتح / الداكن</button></div>
+<main>
+<div id="setup" class="card center"><h3>ربط مشروع فاير بيز (مرة واحدة)</h3>
+<p class="sm">الصق إعدادات تطبيق الويب من Firebase (Project settings ← Your apps ← Web). الخطة المجانية Spark تكفي، بلا بطاقة.</p>
+<textarea id="cfg" rows="5" dir="ltr" placeholder='apiKey: "...", projectId: "...", appId: "..."'></textarea>
+<button id="saveCfg">حفظ ومتابعة</button></div>
+<div id="login" class="card center" style="display:none"><h3>دخول المالك</h3>
+<label>الإيميل</label><input id="email" type="email" dir="ltr"><label>الرقم السري</label><input id="pass" type="password" dir="ltr">
+<div class="btns"><button id="btnIn">دخول</button><button id="btnUp" class="gray">إنشاء حساب المالك</button></div><p class="sm" id="authMsg"></p></div>
+<div id="app" style="display:none">
+<div class="card"><h3>هذا الكمبيوتر</h3>
+<div class="row"><div><label>اسم الجهاز</label><input id="devName"><div class="btns"><button id="btnReg">تفعيل هذا الجهاز</button><button id="btnNewCode" class="gray">رقم جديد</button><button id="btnOff" class="red">إيقاف</button></div><label style="display:block;margin-top:8px"><input type="checkbox" id="autoStart" style="width:auto"> تشغيل تلقائي مع ويندوز وتفعيل الجهاز (نسخة exe فقط)</label></div>
+<div><label>رقم الوصول السري</label><div class="code" id="devCode">— — — —</div></div></div>
+<p class="sm">لا يبدأ أي اتصال إلا برقمك، ويظهر لك طلب موافقة، ثم شريط أحمر ظاهر طول مشاركة الشاشة أو الكاميرا.</p></div>
+<h3 style="margin:6px 4px 12px">أجهزتي</h3><div class="grid" id="devs" style="margin-bottom:18px"></div>
+<div class="card" id="sess" style="display:none"><h3>جلسة مباشرة مع: <span id="sessName"></span></h3>
+<div class="btns" style="margin-bottom:12px"><button id="btnScreen">مشاركة شاشتي</button><button id="btnCam">الكاميرا والميكروفون</button><button id="btnEnd" class="red">إنهاء الجلسة</button></div>
+<div class="btns" style="margin-bottom:12px"><label id="allowWrap" style="display:none;background:var(--card2);padding:9px 12px;border-radius:10px"><input type="checkbox" id="allowCtl" style="width:auto"> اسمح للطرف الآخر بالتحكم بالماوس والكيبورد (يمكنك إلغاءه في أي لحظة)</label><button id="btnCtl" class="gray" style="display:none">تحكم عن بعد: متوقف</button><button id="btnKb" class="gray" style="display:none">لوحة المفاتيح</button><button id="btnClip" class="gray">إرسال الحافظة</button></div>
+<div class="vids"><div><span class="tag">الطرف الآخر</span><video id="vRemote" tabindex="0" autoplay playsinline></video></div><div><span class="tag">أنا</span><video id="vLocal" autoplay playsinline muted></video></div></div>
+<h3 style="margin-top:18px">نقل الملفات</h3><div class="drop"><label for="fileIn">اضغط لاختيار ملفات للإرسال، أو اسحبها إلى هنا، أو الصقها (Ctrl+V)</label><input type="file" id="fileIn" multiple></div><div id="files"></div>
+<h3 style="margin-top:18px">مجلد الجهاز الآخر المشارَك</h3><p class="sm">يعرض فقط المجلد الذي اختاره صاحب الجهاز (نسخة exe). لا شيء خارجه.</p>
+<div class="btns"><button class="gray" id="btnPick" style="display:none">اختيار مجلد للمشاركة على هذا الجهاز</button><button class="gray" id="btnBrowse">تصفح مجلد الطرف الآخر</button><span class="sm" id="rpath" dir="ltr"></span></div><div id="rfiles"></div>
+<h3 style="margin-top:18px">محادثة</h3><div id="chatBox" style="max-height:170px;overflow:auto;margin-bottom:8px"></div>
+<div class="btns" style="flex-wrap:nowrap"><input id="chatIn" placeholder="اكتب رسالة..." style="margin:0"><button id="chatSend">إرسال</button></div></div>
+<div class="card"><h3>إعدادات الاتصال (اختياري)</h3><p class="sm">للشبكات الصارمة: أضف خادم TURN خاصا بك (سطر لكل خادم: <span dir="ltr">turn:host:3478 المستخدم الرمز</span>). بدونه يعمل الاتصال المباشر على أغلب الشبكات فقط.</p><textarea id="turnCfg" rows="3" dir="ltr" placeholder="turn:example.com:3478 user password"></textarea><button class="gray" id="saveTurn">حفظ</button></div>
+<div class="card"><h3>سجل الجلسات</h3><div id="hist" class="sm">لا توجد جلسات بعد.</div></div>
+<div class="card"><h3>سجل النشاط</h3><div id="log"></div></div>
+</div></main></div></div>
+<script>/*FIREBASE*/</script><script>/*CORE*/</script><script>/*APP*/</script></body></html>
