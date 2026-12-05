@@ -1,0 +1,1 @@
+{ "appId": "dz.rezzig.link", "appName": "رزيق لينك", "webDir": "dist-web", "server": { "androidScheme": "https" }, "android": { "allowMixedContent": false } }
